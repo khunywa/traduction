@@ -1,0 +1,11 @@
+# Contenu des series : pages, traductions, bibles, glossaires (reste sur le PC)
+/series/*
+!/series/_modele/
+/ref traduction/
+
+# File d'attente et fichiers temporaires
+/attente/
+__pycache__/
+*.pyc
+.venv/
+.env
